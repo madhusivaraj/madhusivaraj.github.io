@@ -1,36 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta content='width=device-width, initial-scale=1' name='viewport'/>
-    <meta name='description' content='Trying to identify the best way I can help other people'>
-    <meta name='author' content='Madhu Sivaraj'>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Madhu Sivaraj">
     <title>Madhu Sivaraj</title>
-    <link rel="icon" type="image/png" href="favicon.png"/>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+        body {
+            --gutter: clamp(1.5rem, 8vw, 10rem);
+            margin: 0;
+            padding: min(var(--gutter), 14vh) var(--gutter) 2rem;
+            background: #fbfbfb;
+            color: #191919;
+            font: .875rem/1.5 "EB Garamond", Georgia, serif;
+        }
 
+        main { max-width: 40em; overflow-wrap: anywhere; }
+        h1, h2, p, ul { margin: 0; }
+        ul { padding: 0; list-style: none; }
+        h1 { margin-bottom: 1.25rem; font-size: 1.125rem; line-height: 1.3; }
+        h2 { margin-bottom: .75rem; font-size: .9375rem; }
+        p { text-wrap: pretty; }
+        p:last-of-type, .writing li { text-wrap: balance; }
+        p + p, nav { margin-top: .875rem; }
+        section { margin-top: 2rem; }
+
+        a {
+            color: inherit;
+            text-decoration: underline 1px #c4c4c4;
+            text-underline-offset: .17em;
+        }
+        h1 a, nav a { text-decoration: none; }
+        a:hover, a:focus-visible { text-decoration: underline 1px currentColor; }
+        a:focus-visible { outline: 1px solid; outline-offset: 4px; }
+        ::selection { background: #bfdaf3; }
+
+        .writing li { line-height: 1.4; }
+        .writing li + li { margin-top: .875rem; }
+        .writing span {
+            display: block;
+            margin-top: .125rem;
+            font-size: .8125rem;
+            color: #626262;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .5rem 1.5rem;
+            font-size: .8125rem;
+        }
+        nav a { display: inline-block; padding-block: .25rem; white-space: nowrap; }
+
+        @media (max-width: 36rem) {
+            body { padding-inline: clamp(1rem, 6vw, 2rem); }
+            nav ul { gap: 0 clamp(.5rem, 10vw - 1.25rem, 1rem); }
+        }
+
+        @media (pointer: coarse), (max-width: 36rem) {
+            nav a { padding-block: .75rem; }
+            nav { margin-top: .5rem; }
+            section { margin-top: 1.5rem; }
+        }
+
+        @media (max-height: 30rem) {
+            body { padding-block: 1.5rem; }
+        }
+    </style>
+</head>
 <body>
-    <div class="container">
-    <div class="bio">
-    <div class="bio__header">
-        <a href="http://madhusivaraj.com">Madhu Sivaraj</a>
-    </div>
-    <div class="bio__desc">
-        <!--
-        <p>Chief of Staff at World Labs. Focused on building and deploying frontier technologies safely, from research to infrastructure to application, to transform the way we live and work.</p>
-        <p>I started my career in product management at Apple, working on new product introductions and enabling responsible deployment of consumer AI experiences. From there, I joined McKinsey, where I advised companies on navigating the AI transition and commercializing emerging technologies, and researched their impact on business, the economy, and society; and later spent time at General Catalyst, building the firm's thesis on physical AI and workforce transformation. I have an MBA from Harvard and bachelor's and master's degrees in computer science from Rutgers and UIUC.</p>
+    <main>
+        <h1><a href="https://madhusivaraj.com">Madhu Sivaraj</a></h1>
+
+        <p>I run the model team at AMD Research. I joined AMD through its acquisition of World Labs, where I managed the pre-training team and oversaw the development of <a href="https://worldlabs.ai/blog/atlas" target="_blank" rel="noopener noreferrer">Atlas</a> while leading business operations.</p>
+        <p>Earlier in my career, I worked on special projects at Apple and advised technology companies at McKinsey. I have an MBA from Harvard and studied computer science at Rutgers and UIUC.</p>
         <p>Based in San Francisco, but home is always New Jersey.</p>
-        -->
-    </div>
-    <div class="bio__social">
-        <li><a href="mailto:madhusivaraj22@gmail.com?subject=Let's%20chat%2C%20Madhu!">Email</a></li>
-        <li><a href="http://linkedin.com/in/msivaraj" target="_blank">LinkedIn</a></li>
-        <li><a href="http://twitter.com/madhuksivaraj" target="_blank">Twitter</a></li>
-        <li><a href="http://github.com/madhusivaraj" target="_blank">Github</a></li>
-    </div>
+
+        <nav aria-label="Contact and profiles">
+            <ul>
+                <li><a href="mailto:madhusivaraj22@gmail.com?subject=Let's%20chat%2C%20Madhu!">Email</a></li>
+                <li><a href="https://www.linkedin.com/in/msivaraj" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://twitter.com/madhuksivaraj" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                <li><a href="https://scholar.google.com/citations?user=c7HIi7YAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+                <li><a href="https://github.com/madhusivaraj" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+        </nav>
+
+        <section class="writing" aria-labelledby="writing-heading">
+            <h2 id="writing-heading">Research &amp; Writing</h2>
+            <ul>
+                <li>
+                    <a href="https://worldlabs.ai/blog/atlas-paper" target="_blank" rel="noopener noreferrer">Atlas: Autoregressive View Synthesis from Reconstruction to Generation</a>
+                    <span>World Labs, 2026</span>
+                </li>
+                <li>
+                    What Does AI Really Mean for SaaS Companies?
+                    <span>Harvard Business Review, 2026</span>
+                </li>
+                <li>
+                    <a href="https://store.hbr.org/product/boston-dynamics-humanoid-robotics/626062" target="_blank" rel="noopener noreferrer">Boston Dynamics: Humanoid Robotics</a>
+                    <span>Harvard Business School, 2026</span>
+                </li>
+                <li>
+                    <a href="https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai" target="_blank" rel="noopener noreferrer">Agents, robots, and us: Skill partnerships in the age of AI</a>
+                    <span>McKinsey Global Institute, 2025</span>
+                </li>
+                <li>
+                    <a href="https://www.mckinsey.com/capabilities/business-building/our-insights/how-ceos-are-turning-corporate-venture-building-into-outsize-growth" target="_blank" rel="noopener noreferrer">How CEOs are turning corporate venture building into outsize growth</a>
+                    <span>McKinsey &amp; Company, 2024</span>
+                </li>
+            </ul>
+        </section>
+    </main>
 </body>
 </html>
